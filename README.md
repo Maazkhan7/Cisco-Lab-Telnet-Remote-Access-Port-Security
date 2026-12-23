@@ -17,6 +17,8 @@ The topology includes a Router-on-a-Stick (ISP), a Layer 2 switch, two VLANs (IT
 
 ## 🗺️ Network Topology
 
+![Network topology](screenshots/topology.png)
+
 ```
         [Server-PT / DHCP Server: 10.1.1.2]
                       |
@@ -250,15 +252,43 @@ Result: "WELCOME TO PROJECT 115" — Cisco Packet Tracer web server page loaded 
 📦 Project-115-Telnet-PortSecurity/
 ├── 📄 README.md
 ├── 📁 screenshots/
-│   ├── port-security-before.png
-│   ├── port-security-after.png
-│   ├── telnet-pc2-login.png
-│   ├── telnet-pc1-login.png
+│   ├── topology.png
 │   ├── ping-verification.png
-│   ├── web-browser-test.png
-│   └── topology.png
+│   ├── port-security-after.png
+│   ├── port-security-before.png
+│   ├── telnet-pc1-login.png
+│   ├── telnet-pc2-login.png
+│   └── web-browser-test.png
 └── 📄 Project115.pkt       ← Packet Tracer file
 ```
+
+---
+
+## 📸 Screenshots
+
+**Ping verification**
+
+![Ping verification](screenshots/ping-verification.png)
+
+**Port security after**
+
+![Port security after](screenshots/port-security-after.png)
+
+**Port security before**
+
+![Port security before](screenshots/port-security-before.png)
+
+**Telnet PC1 login**
+
+![Telnet PC1 login](screenshots/telnet-pc1-login.png)
+
+**Telnet PC2 login**
+
+![Telnet PC2 login](screenshots/telnet-pc2-login.png)
+
+**Web browser test**
+
+![Web browser test](screenshots/web-browser-test.png)
 
 ---
 
